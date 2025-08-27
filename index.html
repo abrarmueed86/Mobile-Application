@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile App</title>
+    <!-- daisy ui cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#f4f5f7] h-[100vh] flex flex-col justify-center items-center">
+
+    <div class="h-[130px] w-[270px] bg-[url(./assets/bg.png)] flex justify-center items-center bg-cover">
+        <img src="./assets/Group.png" alt="">
+
+    </div>
+    <form class="w-[300px] bg-white p-5 rounded-2xl">
+        <div>
+            <label for="">Mobile Number</label>
+            <br>
+            <input type="text" placeholder="Enter Your Number" id="Mobile-Number" class="input bg-[#f4f5f7] mt-3 rounded-3xl"/>
+            <label for=""></label>
+        </div>
+        <div class="mt-5">
+            <label for="">4 Digit Pin</label>
+            <br>
+            <input type="text" placeholder="Enter 4 Digit Pin" id="Pin-Number" class="input bg-[#f4f5f7] mt-3 rounded-3xl" />
+            <label for=""></label>
+        </div>
+        <button class="btn bg-[#0874f2] text-white mt-3 rounded-3xl w-full" id="loginButton">Login</button>
+    </form>
+
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
